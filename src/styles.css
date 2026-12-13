@@ -350,3 +350,9 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+/* Sembunyikan hamburger pada desktop */
+@media (min-width: 768px) {
+  .site-header .icon-button {
+    display: none;
+  }
+}
