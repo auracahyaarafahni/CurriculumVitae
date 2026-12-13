@@ -3,6 +3,6 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   // Nama repository GitHub Pages: https://USERNAME.github.io/Arafahni/
-  base: '/Arafahni/',
+  base: '/CurriculumVitae/',
   plugins: [tailwindcss()],
 });
