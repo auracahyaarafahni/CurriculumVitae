@@ -12,10 +12,11 @@ export const profile = {
   socialLinks: [
     { label: 'Instagram', handle: '@uraa.pan', href: 'https://www.instagram.com/cumara.xx?cnvx=bDczNTZ4MW11NGdu' },
     { label: 'LinkedIn', handle: 'Aura Cahya Arafahni', href: 'https://www.linkedin.com/in/aura-cahya-arafahni-ab8112323?utm_source=share_via&utm_content=profile&utm_medium=member_ios' },
-    { label: 'Email', handle: 'fahnicahya21@gmail.com', href: '' },
+    { label: 'Email', handle: 'fahnicahya21@gmail.com', href: 'https://mail.google.com/mail/?view=cm&fs=1&to=fahnicahya21%40gmail.com' },
   ],
   interests: ['Travelling', 'Hiking', 'Watching Movies'],
   photo: `${import.meta.env.BASE_URL}images/profile/aura_profile.webp`,
+  photo1: `${import.meta.env.BASE_URL}images/profile/aura.webp`,
 };
 
 export const navigation = [

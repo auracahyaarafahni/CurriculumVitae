@@ -385,6 +385,7 @@ img { display: block; max-width: 100%; }
   .contact-form-card { padding: 25px 20px; }
 }
 
+
 @media (max-width: 380px) {
   .container-shell { width: calc(100% - 32px); }
   .brand-mark { width: 34px; height: 34px; }
