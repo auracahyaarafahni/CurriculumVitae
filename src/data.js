@@ -22,7 +22,7 @@ export const profile = {
 export const navigation = [
   { label: 'Beranda', to: '/' },
   { label: 'Profil', to: '/profile' },
-  { label: 'Portofolio', to: '/portfolio' },
+  { label: 'Story', to: '/portfolio' },
   { label: 'Kontak', to: '/contact' },
 ];
 
